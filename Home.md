@@ -12,8 +12,8 @@
 ## Production
 * Backup
 * Create World from
-** scratch
-** clone
+    * scratch
+    * clone
 ## Development
 * find hooks
 * debug Actor
