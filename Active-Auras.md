@@ -1,0 +1,3 @@
+# Active-Auras
+
+[Active-Auras](https://github.com/kandashi/Active-Auras) is not by MRPrimate, but is in the set of modules required to make maximum use of the importing from DnDBeyond. Functionality-wise the core part is enabling Tokens to affect each other (in combat). The common use case would be automatically adding and removing the Effects provided by the Paladin Aura of Protection to those Actor Tokens that should get the Effects.
