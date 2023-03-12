@@ -14,6 +14,7 @@
 * Create World from
     * scratch
     * clone
+* [Summon (X) Spell: Configuration and Customization](https://github.com/itteerde/fvttconfig/wiki/Summon-(X)-Spell-Configuration-and-Customization)
 ## Development
 * find hooks
 * debug Actor
