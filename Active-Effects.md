@@ -46,6 +46,33 @@ The date available for each is
 
 **TODO:** more are almost certainly working, too, for example modifying `max`.
 
+## Skills
+
+For ever Skill there is the same data available. The [skill] needs to replaced by the abbreviation required.
+
+The abbreviations are:
+* Animal Handling: `ani`
+* Acrobatics: `arc` (their typo, not mine)
+* Athletics: `ath`
+* Deception: `dec`
+* History: `his`
+* Insight: `ins`
+* Investigation: `inv`
+* Intimidation: `itm`
+* Medicine: `med`
+* Nature: `nat`
+* Persuasion: `per`
+* Perception: `prc`
+* Performance: `prf`
+* Religion: `rel`
+* Slight Of Hand: `slt`
+* Stealth: `ste`
+* Survival: `sur`
+
+Data
+* Skill Check bonus: `skills.[skill].bonus.check`
+* Passive bonus: `skills.[skill].bonus.passive`
+
 # Links
 
 * https://hackmd.io/@foundryvtt-dnd5e/active-effects
