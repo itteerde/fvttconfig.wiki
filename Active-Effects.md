@@ -6,7 +6,9 @@
 system.bonuses.mwak.attack
 ``` 
 and 
-```system.bonuses.mwak.damage```
+```
+system.bonuses.mwak.damage
+```
 
 * Ranged Weapon Attacks: `system.bonuses.rwak.attack` and `system.bonuses.rwak.damage`
 * Melee Spell Attacks: `system.bonuses.msak.attack` and `system.bonuses.msak.damage`
