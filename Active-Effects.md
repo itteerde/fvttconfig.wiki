@@ -1,7 +1,7 @@
 # Quick Access
 
 ## Attack Bonus or Attack Damage Bonus
-* system.bonuses.mwak.
+* Melee Weapon Attacks: `system.bonuses.mwak.attack` and `system.bonuses.mwak.damage`
 
 # Definitions
 
