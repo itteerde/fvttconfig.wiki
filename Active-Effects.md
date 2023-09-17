@@ -8,7 +8,7 @@
 
 # Definitions
 
-* [number] is any number.
+* [number] is any integer.
 * [formula] is any roll formula (for an optimistic understanding of any).
 
 # How-To
