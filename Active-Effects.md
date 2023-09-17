@@ -1,9 +1,7 @@
 # Quick Access
 
 ## Attack Bonus or Attack Damage Bonus
-* Melee Weapon Attacks: 
-```system.bonuses.mwak.attack``` 
-and `system.bonuses.mwak.damage`
+* Melee Weapon Attacks: `js system.bonuses.mwak.attack` and `system.bonuses.mwak.damage`
 * Ranged Weapon Attacks: `system.bonuses.rwak.attack` and `system.bonuses.rwak.damage`
 * Melee Spell Attacks: `system.bonuses.msak.attack` and `system.bonuses.msak.damage`
 * Ranged Spell Attacks: `system.bonuses.rsak.attack` and `system.bonuses.rsak.damage`
