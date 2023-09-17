@@ -6,7 +6,7 @@
 system.bonuses.mwak.attack
 ``` 
 and 
-```
+```js
 system.bonuses.mwak.damage
 ```
 
