@@ -7,6 +7,9 @@
 * Melee Spell Attacks: `system.bonuses.msak.attack` and `system.bonuses.msak.damage`
 * Ranged Spell Attacks: `system.bonuses.rsak.attack` and `system.bonuses.rsak.damage`
 
+## Armor
+* Bonus to AC (if the armor is calculated as default): `system.attributes.ac.bonus`
+
 # Definitions
 
 * [number] is any integer.
