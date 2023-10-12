@@ -49,6 +49,9 @@ The date available for each is
 
 **TODO:** more are almost certainly working, too, for example modifying `max`.
 
+## Armor
+* Bonus to AC (if the armor is calculated as default): `system.attributes.ac.bonus`
+
 ## Skills
 
 For ever Skill there is the same data available. The [skill] needs to replaced by the abbreviation required.
