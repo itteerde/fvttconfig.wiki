@@ -46,6 +46,7 @@ The abbreviations are
 The date available for each is
 * Skill Check bonus: `abilities.[ability].bonuses.check`
 * Save bonus: `abilities.[ability].bonuses.save`
+* Value: `system.abilities.[ability].value`
 
 **TODO:** more are almost certainly working, too, for example modifying `max`.
 
