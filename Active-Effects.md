@@ -76,6 +76,11 @@ The abbreviations are:
 * Stealth: `ste`
 * Survival: `sur`
 
+## Saves
+
+* all: `system.bonuses.abilities.save`
+* stat: `system.abilities.[abbreviation].bonuses.save`
+
 Data
 * Skill Check bonus: `skills.[skill].bonus.check`
 * Passive bonus: `skills.[skill].bonus.passive`
