@@ -87,4 +87,5 @@ Data
 
 # Links
 
+* https://github.com/foundryvtt/dnd5e/wiki/Active-Effect-Guide
 * https://hackmd.io/@foundryvtt-dnd5e/active-effects
