@@ -85,6 +85,10 @@ Data
 * Skill Check bonus: `skills.[skill].bonus.check`
 * Passive bonus: `skills.[skill].bonus.passive`
 
+## Senses
+
+- Darkvision: `system.attributes.senses.darkvision`
+
 # Links
 
 * https://github.com/foundryvtt/dnd5e/wiki/Active-Effect-Guide
