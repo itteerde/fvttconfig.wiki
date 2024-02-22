@@ -90,6 +90,11 @@ Data
 
 - Darkvision: `system.attributes.senses.darkvision`
 
+
+# Examples
+
+- `Hexblade's Curse` only gets time keeping and targeting token style `ActiveEffect` as the `changes` would apply always for the duration, while they in fact only are to be applied when afflicting the cursed target.
+
 # Links
 
 * https://github.com/foundryvtt/dnd5e/wiki/Active-Effect-Guide
