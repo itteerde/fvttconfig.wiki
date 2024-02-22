@@ -93,7 +93,7 @@ Data
 
 # Examples
 
-- `Hexblade's Curse` only gets time keeping and targeting token style `ActiveEffect` as the `changes` would apply always for the duration, while they in fact only are to be applied when afflicting the cursed target.
+- `Hexblade's Curse` only gets time keeping and targeting token style `ActiveEffect` as the `changes` would apply always for the Duration, while they in fact only are to be applied when afflicting the cursed Target. The `ActiveEffect` is to be applied to the Target.
 
 # Links
 
