@@ -22,6 +22,7 @@ The options available can be investigated by looking into the Actor's RollData, 
 let actor = canvas.tokens.controlled[0].actor
 actor.getRollData()
 ```
+Note `flags.dnd5e`.
 
 # Available Data
 
