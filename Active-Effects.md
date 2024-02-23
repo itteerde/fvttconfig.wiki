@@ -94,6 +94,7 @@ Data
 # Examples
 
 - `Banishment` only gets one time keeping and targting token style `ActiveEffect` that should be applied to all Targets. The caster's Actor should get the `Concentrating` `Status` (Condition). The `ActiveEffect` upon being assigned actually gets an `origin` information that allows tracking the source, but it is hard to imagine running in any significant number of cases where the link is not obvious or easy to figure out (resuming combat with sessions break).
+- `False Life` only gets the time keeping and targeting token style `ActiveEffect` without `changes` as adding a resource would happen over and over again (`ActiveEffect`s don't work for `hp` or `temphp` [`value`, they can, with caution, be used for the maxima]).
 - `Hexblade's Curse` only gets time keeping and targeting token style `ActiveEffect` as the `changes` would apply always for the Duration, while they in fact only are to be applied when afflicting the cursed Target. The `ActiveEffect` is to be applied to the Target.
 
 # Links
