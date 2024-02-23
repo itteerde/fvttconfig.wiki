@@ -57,6 +57,7 @@ The date available for each is
 
 ## Movement
 ```js
+system.attributes.movement
 {
     "burrow": 0,
     "climb": 0,
