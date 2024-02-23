@@ -68,7 +68,7 @@ The date available for each is
 }
 ```
 like:
-- system.attributes.movement.walk
+- Movement Speed (Walk): `system.attributes.movement.walk`
 
 
 ## Skills
