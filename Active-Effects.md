@@ -54,6 +54,23 @@ The date available for each is
 ## Armor
 * Bonus to AC (if the armor is calculated as default): `system.attributes.ac.bonus`
 
+
+## Movement
+```js
+{
+    "burrow": 0,
+    "climb": 0,
+    "fly": 0,
+    "swim": 0,
+    "walk": 30,
+    "units": "ft",
+    "hover": false
+}
+```
+like:
+- system.attributes.movement.walk
+
+
 ## Skills
 
 For ever Skill there is the same data available. The [skill] needs to replaced by the abbreviation required.
