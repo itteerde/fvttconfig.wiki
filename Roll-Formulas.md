@@ -13,3 +13,6 @@ min(@item.level+2,6)d8
 ```txt
 floor(@item.level/2)d8+@mod
 ```
+
+# Links
+- [dnd5e](https://github.com/foundryvtt/dnd5e/wiki/Roll-Formulas)
