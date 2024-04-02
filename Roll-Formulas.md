@@ -1,3 +1,7 @@
+# Abilities
+
+The specific keys are `str`, `dex`, `con`, `int`, `wis`, and `cha`, to be used like `@abilities.dex.mod`.
+
 ### Divine Smite (not tested)
 
 ```txt
